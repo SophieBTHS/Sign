@@ -32,6 +32,5 @@ public class Main {
         System.out.println(x);
         str = sign5.getLines();
         System.out.println(str);
-
     }
 }
